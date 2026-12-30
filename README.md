@@ -1,8 +1,18 @@
-# React + Vite
+# isaiahcapers.dev
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio site. One HTML page with plain CSS and JavaScript, built with Vite and hosted on Netlify.
 
-Currently, two official plugins are available:
+The three demos follow rules from the real projects:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Mathly Review:** which subscription statuses unlock a lesson
+- **Video editor:** removing quiet parts without touching locked action
+- **Treadmill Coach:** pausing the workout when the belt stops
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` writes the site to `dist/`.

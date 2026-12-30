@@ -1,24 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Isaiah's Portfolio</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous"
-    ></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Isaiah Capers, full-stack developer</title>
+<link rel="canonical" href="https://isaiahcapers.dev/">
+<meta property="og:title" content="Isaiah Capers, full-stack developer">
+<meta property="og:description" content="Backend-leaning developer and trained commercial pilot. Three projects with parts you can try.">
+<meta property="og:url" content="https://isaiahcapers.dev/"><meta property="og:type" content="website">
+<link rel="icon" href="/icon.svg">
+<meta name="description" content="Isaiah Capers is a full-stack developer in Jacksonville, Florida, who leans backend. TypeScript, Node.js, React and PostgreSQL.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap">
+<style>
+:root{--sky:#1b65a6;--earth:#5f3b22;--or:#ffa033;--ink:#14202b;--soft:#4d5b68;--line:#ccd6df}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.6 B612,Verdana,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:700}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:clamp(24px,3vw,30px)}p{margin:0}
+.w{max-width:1160px;margin:auto;padding-inline:max(18px,4vw)}.row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+button,a.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border:2px solid currentColor;border-radius:6px;font:700 16px/1.2 B612,Verdana,sans-serif;background:none;color:inherit;text-decoration:none;cursor:pointer}
+a.go{background:var(--or);border-color:var(--or);color:#1c1206}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{--px:73%;--ox:61.5%;--hz:71%;--b:0deg;position:relative;min-height:700px;background:var(--sky);color:#fff;overflow:hidden}
+.hero .w{position:relative;z-index:3}nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}nav a{text-decoration:none;font-weight:700;padding:10px 0}nav .row{gap:22px}
+.gnd{position:absolute;left:-50%;width:200%;top:var(--hz);height:160%;background:var(--earth);border-top:4px solid #fff;transform-origin:var(--ox) 0;transform:rotate(var(--b));transition:transform .5s ease-out}
+.att{position:absolute;left:var(--px);top:var(--hz);width:420px;height:420px;margin:-210px 0 0 -210px;z-index:2;pointer-events:none}.lad{transform-origin:210px 210px;transform:rotate(var(--b));transition:transform .5s ease-out}
+.say{max-width:560px;padding-top:34px}.say h1{font-size:clamp(40px,6vw,60px)}.say p{font-size:19px;margin:16px 0 24px}
+@media(max-width:820px){.hero{--px:50%;--ox:50%;--hz:76%;min-height:800px}.att{width:290px;height:290px;margin:-145px 0 0 -145px}.say{padding-top:14px}nav .row{gap:16px}}
+</style>
+<header class="hero" id="hero"><div class="gnd"></div>
+<svg class="att" viewBox="0 0 420 420" role="img" aria-label="Aircraft attitude indicator showing level flight"><g class="lad" stroke="#fff" stroke-width="3" fill="none"><path d="M160 150h100M182 180h56M160 270h100M182 240h56M182 120h56M182 300h56"/><g fill="#fff" stroke="none" font-size="17" font-weight="700" font-family="B612,Verdana,sans-serif"><text x="128" y="156">10</text><text x="270" y="156">10</text><text x="128" y="276">10</text><text x="270" y="276">10</text></g><path d="M210 42l-11 20h22z" fill="#fff" stroke="none"/></g>
+<path d="M61 124A172 172 0 0 1 359 124" fill="none" stroke="#fff" stroke-width="3"/><path d="M61 124l-14-8M359 124l14-8M124 61l-8-14M296 61l8-14M210 38V20" stroke="#fff" stroke-width="3"/>
+<path d="M70 205h82v26h-10v-16H70zM350 205h-82v26h10v-16h72z" fill="#ffa033" stroke="#1c1206" stroke-width="2"/><rect x="203" y="203" width="14" height="14" fill="#ffa033" stroke="#1c1206" stroke-width="2"/></svg>
+<div class="w"><nav aria-label="Main"><a href="#hero">Isaiah Capers</a><div class="row"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<div class="say"><h1>I build software that holds steady</h1><p>I'm a full-stack developer who leans backend, and a trained commercial pilot. I build with AI coding agents and check the work with tests.</p><div class="row"><a class="b go" href="#work">See my work</a><a class="b" href="/Isaiah_Capers_Resume.pdf">Resume</a><a class="b" href="https://github.com/Isaiahcapers">GitHub</a></div></div></div></header>
+<main>
+<style>
+.pj{padding-block:clamp(40px,6vw,76px)}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(26px,5vw,60px);align-items:center}
+.pj ul{padding-left:20px;margin:16px 0 20px}.pj li{margin:8px 0}.st{font-size:15px;margin-top:10px}.cap{font-size:14px;margin-top:10px}
+#work{padding-block:clamp(40px,6vw,72px) clamp(28px,4vw,44px)}#work p{max-width:62ch;margin-top:10px;color:var(--soft)}
+.math{background:#2d3f38;color:#f0ede4}.math button{border-width:1.5px;min-height:44px;padding:6px 14px;font-size:15px}.math button[aria-pressed=true]{background:#f0ede4;color:#24332d}
+.les{background:#24332d;border:6px solid #8a6f4d;border-radius:6px;margin-top:14px;overflow:hidden}.les svg{display:block;width:100%}.les p{padding:12px 16px;background:#1b2823;font-weight:700}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="w" id="work"><h2>Three projects, with parts you can try</h2><p>Each demo is a small version of a rule or feature from the real project.</p></section>
+<section><div class="math" style="padding-block:clamp(36px,5vw,64px)"><div class="w two"><div><h3>Mathly Review</h3><p class="st">Next.js, TypeScript, PostgreSQL, Stripe, Redis</p><ul><li>A subscription site for math video courses.</li><li>Password and Google sign-in, password reset, one active device per account and rate limiting.</li><li>Stripe webhooks keep each subscription in step with what the member can watch.</li><li>328 automated tests, plus browser tests for sign-up, payment and the paywall.</li><li>I also tested sign-in, test payments and password reset by hand.</li></ul><a class="b" href="https://mathlyreview.com">Visit mathlyreview.com</a></div>
+<div><p style="margin-bottom:10px"><strong>Who can watch? Pick a subscription.</strong></p><div class="row" id="subs"></div><div class="les"><svg viewBox="0 0 520 230" aria-hidden="true"><g id="open" fill="none" stroke="#f0ede4" stroke-width="4" stroke-linecap="round"><path d="M60 190H300M80 210V40M80 190C140 190 170 60 290 52"/><path d="M180 122l70-46" stroke="#e8c15a"/><path d="M345 80h120M345 112h90M345 144h110" stroke-width="5" opacity=".75"/></g><g id="shut" fill="none" stroke="#f0ede4" stroke-width="7"><rect x="215" y="100" width="90" height="72" rx="6" fill="#f0ede4"/><path d="M233 100V74a27 27 0 0 1 54 0v26"/></g></svg><p id="verdict" role="status"></p></div></div></div></div></section>
+<style>
+.edit{background:#ece4d7;color:#2a241d}.tl{background:#faf6ef;border:1px solid #887c6c;border-radius:6px;padding:14px;overflow:hidden}.trk{display:flex;gap:3px;height:62px;margin:8px 0}.trk i{display:flex;align-items:center;justify-content:center;border-radius:3px;background:#dde2e8;border:2px solid #5f6f88;font:700 13px B612,sans-serif;color:#2a241d;transition:flex-grow .45s,opacity .3s;overflow:hidden;white-space:nowrap}
+.trk i.lock{border-color:#147377;background:#cfe6e6}.trk i.q{background:#eadedb;border:2px dashed #b83a36}.trk.cut i.q{flex-grow:0!important;opacity:0;border-width:0;margin-right:-3px}.wv{height:36px;width:100%;display:block}
+.run{background:#c43c26;color:#fff}.bars{display:flex;align-items:flex-end;gap:5px;height:190px;border-bottom:4px solid #fff}.bars i{flex:1;background:#fff;border-radius:3px 3px 0 0;opacity:.55}.bars i.on{opacity:1}
+</style>
+<section class="edit pj"><div class="w two"><div style="order:2"><h3>Desktop video editor</h3><p class="st">TypeScript, React, Electron, FFmpeg</p><ul><li>A Windows app that turns hours of gameplay into a video worth watching.</li><li>Speech detection runs on the computer to help find quiet stretches.</li><li>Action can be locked so no cut removes it. Every edit can be undone, and the source file is never changed.</li><li>Six layers of automated tests run on every change.</li></ul><p><strong>The code is private. I'm happy to walk you through it.</strong></p></div>
+<div><div class="tl"><div class="row" style="justify-content:space-between"><strong id="len"></strong><button id="cut" aria-pressed="false">Remove quiet parts</button></div><div class="trk" id="trk"></div></div><p class="cap">A simplified timeline with sample footage, not the app itself.</p></div></div></section>
+<section class="run pj"><div class="w two"><div><h3>Treadmill Coach</h3><p class="st">JavaScript, Web Bluetooth</p><ul><li>Build an interval workout, then let the app set the treadmill's speed and incline.</li><li>It only sends a speed while the belt is moving. If the belt stops, the workout pauses until a person restarts it.</li><li>It gives spoken cues and reconnects if the signal drops.</li></ul></div>
+<div><div class="bars" id="bars" aria-hidden="true"></div><p style="margin:12px 0" id="step" role="status"></p><div class="row"><button id="nx">Next interval</button><button id="stp">Stop the belt</button></div></div></div></section>
+<style>
+.ab{padding-block:clamp(44px,6vw,80px)}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:30px clamp(26px,4vw,52px);margin-top:26px}.cols h3{font-size:20px;border-top:4px solid var(--sky);padding-top:12px;margin-bottom:8px}.cols p+p{margin-top:10px}
+footer{background:var(--earth);color:#fff;border-top:4px solid #fff;padding-block:clamp(44px,6vw,76px)}footer p{margin:12px 0 22px;max-width:54ch}
+</style>
+<section class="ab w" id="about"><h2>From the flight deck to the sales floor to code</h2><div class="cols">
+<div><h3>How I work with AI</h3><p>I use coding agents every day. I write down the rules first, ask for a failing test before the feature, and don't merge until every check passes.</p><p>Then I use it myself. Signing in with Google by hand is how I caught accounts missing a name while every test was passing.</p></div>
+<div><h3>Pilot</h3><p>I trained as a commercial pilot with a multi-engine instrument rating. It taught me checklists, calm decisions and planning for what happens when something fails.</p></div>
+<div><h3>Sales leader</h3><p>I've been with Mattress Firm since 2018, where I'm a Senior Sales Manager. I helped grow revenue at two locations from $3.75M to $4.5M, and I'm used to explaining complicated things plainly.</p></div>
+<div><h3>Skills</h3><p>TypeScript, JavaScript, Python, SQL, Node.js, Express, Next.js, React, PostgreSQL, MongoDB, Playwright, Vitest, Docker and GitHub Actions.</p></div>
+<div><h3>Training</h3><p>Full-Stack Web Development Certificate, University of Central Florida, 2024.</p><p>Boot.dev backend path, in progress.</p><p>Aviation Professional Pilot A.S., Florida State College at Jacksonville.</p></div>
+<div><h3>Looking for</h3><p>Backend or full-stack roles, remote or in Jacksonville, Florida.</p></div></div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Let's talk</h2><p>Email is best: <strong>isaiahc.dev@gmail.com</strong></p><div class="row"><a class="b go" href="mailto:isaiahc.dev@gmail.com">Email me</a><button id="cp">Copy address</button><a class="b" href="https://www.linkedin.com/in/isaiah-capers-6989ab88/">LinkedIn</a><a class="b" href="https://github.com/Isaiahcapers">GitHub</a></div></div></footer>
+<script>{
+const $=i=>document.getElementById(i),hero=$('hero'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calm){hero.style.setProperty('--b','-9deg');setTimeout(()=>hero.style.setProperty('--b','0deg'),350);hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')hero.style.setProperty('--b',((e.clientX/innerWidth-.5)*9).toFixed(1)+'deg')});hero.addEventListener('pointerleave',()=>hero.style.setProperty('--b','0deg'))}
+const subs=[['Active',1,'Open. The subscription is active.'],['Canceled, still paid up',1,'Open until the end of the paid period.'],['Canceled, period over',0,'Locked. The paid period has ended.'],['Payment never finished',0,'Locked. Checkout was not completed.'],['No subscription',0,'Locked. Visitors see lesson titles only.']];
+const pick=n=>{const s=subs[n];$('open').style.display=s[1]?'':'none';$('shut').style.display=s[1]?'none':'';$('verdict').textContent=s[2];[...$('subs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
+subs.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>pick(i);$('subs').append(b)});pick(0);
+const seg=[['Fight',14,'lock'],['Quiet',9,'q'],['Talk',10,''],['Quiet',12,'q'],['Fight',15,'lock']];
+$('trk').innerHTML=seg.map(s=>`<i class="${s[2]}" style="flex:${s[1]} 1 0">${s[0]}</i>`).join('');
+let cut=false;const tl=()=>{const m=seg.reduce((a,s)=>a+(cut&&s[2]==='q'?0:s[1]),0);$('trk').classList.toggle('cut',cut);$('len').textContent=m+' minutes';$('cut').textContent=cut?'Undo':'Remove quiet parts';$('cut').setAttribute('aria-pressed',cut)};$('cut').onclick=()=>{cut=!cut;tl()};tl();
+const iv=[['Warm up',3],['Run',6.5],['Walk',3.5],['Run',7],['Walk',3.5],['Run',7.5],['Cool down',2.5]];let k=1,stop=false;
+$('bars').innerHTML=iv.map(v=>`<i style="height:${v[1]/8*100}%"></i>`).join('');
+const go=()=>{[...$('bars').children].forEach((b,i)=>b.classList.toggle('on',i===k&&!stop));$('step').textContent=stop?'Belt stopped. The workout is paused until you restart it.':`${iv[k][0]} at ${iv[k][1]} mph`;$('nx').disabled=stop;$('nx').style.opacity=stop?.5:1;$('stp').textContent=stop?'Restart':'Stop the belt'};
+$('nx').onclick=()=>{k=(k+1)%iv.length;go()};$('stp').onclick=()=>{stop=!stop;go()};go();
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText('isaiahc.dev@gmail.com');$('cp').textContent='Copied'}catch{$('cp').textContent='Select it above to copy'}};
+}</script></body></html>
